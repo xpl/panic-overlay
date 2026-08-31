@@ -57,7 +57,7 @@ npm install
 
 ## Disabling Automatic Error Handling
 
-Once imported, `panic-overlay` shows itself whenever an uncaught error occurs in a browser. This can be undesirable in a production environment. You can disable that behavior in run-time:
+Once imported, `panic-overlay` shows itself whenever an uncaught error occurs in a browser, but only if the browser DevTools are closed. This can be undesirable in a production environment. You can disable that behavior in run-time:
 
 ```javascript
 import panic from 'panic-overlay'
