@@ -1,3 +1,5 @@
+
+
 # panic-overlay <sup>BETA</sup> 💥✨[![Build Status](https://travis-ci.org/xpl/panic-overlay.svg?branch=master)](https://travis-ci.org/xpl/panic-overlay) [![NPM](https://img.shields.io/npm/v/panic-overlay.svg)](http://npmjs.com/package/panic-overlay)
 
 A lightweight standalone plain JS alternative to `react-error-overlay` that is not tied to React / Webpack and works with any framework or even without one.
@@ -51,6 +53,7 @@ npm install
 | ----------------------- | ----------------------------------- | --------------------------------------------------------- |
 | `<script>` tag          | `npm run demo-no-bundler`           | [`demo/no-bundler`](/demo/no-bundler)                     |
 | Parcel                  | `npm run demo-parcel-vanilla`       | [`demo/parcel-vanilla`](/demo/parcel-vanilla)             |
+| Parcel (async)          | `npm run demo-parcel-vanilla-async` | [`demo/parcel-vanilla-async`](/demo/parcel-vanilla-async) |
 | Parcel (React JSX)      | `npm run demo-parcel-react`         | [`demo/parcel-react`](/demo/parcel-react)                 |
 | Webpack                 | `npm run demo-webpack-vanilla`      | [`demo/webpack-vanilla`](/demo/webpack-vanilla)           |
 | Snowpack                | `npm run demo-snowpack-vanilla`     | [`demo/snowpack-vanilla`](/demo/snowpack-vanilla)         |
@@ -122,4 +125,4 @@ Color logging with displaying of the _log call location_ (file + line), so you c
 log.bright.green ('Syncing order books...')
 ```
 
-<img width="423" alt="Screen Shot 2019-05-15 at 17 38 15" src="https://user-images.githubusercontent.com/1707/57784232-3f934200-7738-11e9-8136-d2cc88879c92.png">
+<img width="423" alt="Screen Shot 2019-05-15 at 17 38 15" src="https://user-images.githubusercontent.com/1707/57784232-3f934200-7738-11e9-935c-32a11d689c92.png">
